@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AzureWings — Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand"><span class="brand-name">AzureWings</span></a>
+            <nav class="nav" aria-label="Primary">
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section container fade-up">
+            <div class="section-head">
+                <h1>Contact Us</h1>
+                <p class="muted">Questions? Custom itineraries? Our travel experts are here to help.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-wrap">
+                    <form class="contact-form" action="#" method="post" novalidate>
+                        <div class="form-row">
+                            <label for="name">Full name</label>
+                            <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+                        </div>
+
+                        <div class="form-row">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                        </div>
+
+                        <div class="form-row">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us about your ideal trip..." required></textarea>
+                        </div>
+
+                        <div class="form-row form-actions">
+                            <button type="submit" class="btn btn-primary">Send message</button>
+                            <button type="reset" class="btn btn-ghost">Reset</button>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="contact-info">
+                    <h3>Office</h3>
+                    <p>12 Ocean Breeze Ave, Lekki, Lagos</p>
+                    <p><strong>Email:</strong> hello@azurewings.example</p>
+                    <p><strong>Phone:</strong> +234 900 123 4567</p>
+
+                    <div class="map-placeholder" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=900&q=80" alt="map placeholder" />
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-column">
+                    <a href="index.html" class="brand">
+                        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 12c0 5 4 9 9 9s9-4 9-9S16 3 11 3 2 7 2 12z" fill="currentColor" />
+                        </svg>
+                        <span class="brand-name">AzureWings</span>
+                    </a>
+                    <p class="muted">Your journey begins here. Experience the world with our curated travel packages.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <nav class="footer-nav">
+                        <a href="#about">About Us</a>
+                        <a href="destinations.html">Destinations</a>
+                        <a href="#featured-tours">Tours</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <div class="socials">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <p class="muted">Subscribe to our newsletter for the latest travel deals and inspiration.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="muted">© <span id="year"></span> AzureWings Travel. All rights reserved.</p>
+                <nav class="footer-nav-bottom">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>

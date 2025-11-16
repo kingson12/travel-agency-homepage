@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AzureWings — Destinations</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="destinations-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand"
+          ><span class="brand-name">AzureWings</span></a
+        >
+        <nav class="nav" aria-label="Primary">
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-expanded="false"
+            aria-controls="navList"
+          >
+            <span class="sr-only">Toggle navigation</span>
+            <span class="hamburger"></span>
+          </button>
+          <ul class="nav-list" id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="#">Tours</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a href="#" class="btn btn-primary">Book Now</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="destinations-hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Explore destinations around the world</h1>
+            <p class="muted">
+              Hand-picked itineraries, curated experiences, and seasonal deals.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <input
+              aria-label="Search destinations"
+              id="dstSearch"
+              placeholder="Search destinations, countries..."
+              class="search-input"
+            />
+            <div class="view-toggle" role="tablist" aria-label="View">
+              <button
+                class="btn btn-outline active"
+                data-view="grid"
+                aria-pressed="true"
+              >
+                Grid
+              </button>
+              <button
+                class="btn btn-outline"
+                data-view="list"
+                aria-pressed="false"
+              >
+                List
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="layout-grid">
+          <aside class="filter-sidebar" aria-label="Filters">
+            <div class="filter-card">
+              <h4>Filter</h4>
+              <label for="type">Type</label>
+              <select id="type" name="type">
+                <option>All</option>
+                <option>Beach</option>
+                <option>City</option>
+                <option>Adventure</option>
+              </select>
+
+              <label for="duration">Duration</label>
+              <select id="duration" name="duration">
+                <option>Any</option>
+                <option>3-5 days</option>
+                <option>6-9 days</option>
+                <option>10+ days</option>
+              </select>
+
+              <label for="budget">Budget</label>
+              <select id="budget" name="budget">
+                <option>Any</option>
+                <option>Budget</option>
+                <option>Mid</option>
+                <option>Luxury</option>
+              </select>
+
+              <div class="filter-actions">
+                <button class="btn btn-primary">Apply</button>
+                <button class="btn btn-outline">Reset</button>
+              </div>
+            </div>
+
+            <div class="filter-card popular-tags">
+              <h4>Popular</h4>
+              <div class="tags">
+                <button class="tag">Europe</button>
+                <button class="tag">Asia</button>
+                <button class="tag">Beaches</button>
+                <button class="tag">Nature</button>
+              </div>
+            </div>
+          </aside>
+
+          <div class="results-area">
+            <div class="results-head">
+              <p class="muted">Showing <strong>6</strong> results</p>
+              <div class="sort">
+                <label for="sortBy">Sort</label>
+                <select id="sortBy">
+                  <option>Recommended</option>
+                  <option>Price: Low to High</option>
+                  <option>Duration</option>
+                  <option>Popularity</option>
+                </select>
+              </div>
+            </div>
+
+            <div
+              class="cards-wrap full destinations-grid"
+              id="destinationsGrid"
+            >
+              <article class="card">
+                <div class="card-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"
+                    alt="Paris"
+                  />
+                  <div class="card-badge">France</div>
+                </div>
+                <div class="card-body">
+                  <h3>Paris City Lights</h3>
+                  <p>
+                    Romantic streets, museums, and gourmet dining. 4 nights
+                    package from $999.
+                  </p>
+                  <div class="card-meta">
+                    <span class="muted">4 nights</span>
+                    <span class="price">$999</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="btn btn-sm" href="#">Details</a>
+                    <a class="btn btn-outline" href="#">Book</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
+                    alt="Iceland"
+                  />
+                  <div class="card-badge">Iceland</div>
+                </div>
+                <div class="card-body">
+                  <h3>Arctic Wonders</h3>
+                  <p>
+                    Glaciers, northern lights, and geothermal baths. 6 nights
+                    from $1,499.
+                  </p>
+                  <div class="card-meta">
+                    <span class="muted">6 nights</span>
+                    <span class="price">$1,499</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="btn btn-sm" href="#">Details</a>
+                    <a class="btn btn-outline" href="#">Book</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=900&q=80"
+                    alt="New Zealand"
+                  />
+                  <div class="card-badge">NZ</div>
+                </div>
+                <div class="card-body">
+                  <h3>Kiwi Trails</h3>
+                  <p>
+                    Road trips, fjords and local Maori experiences. 8 nights
+                    from $1,899.
+                  </p>
+                  <div class="card-meta">
+                    <span class="muted">8 nights</span>
+                    <span class="price">$1,899</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="btn btn-sm" href="#">Details</a>
+                    <a class="btn btn-outline" href="#">Book</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+                    alt="Maldives"
+                  />
+                  <div class="card-badge">Maldives</div>
+                </div>
+                <div class="card-body">
+                  <h3>Maldives Escape</h3>
+                  <p>
+                    Overwater villas, coral reefs and pure relaxation. 5 nights
+                    from $1,199.
+                  </p>
+                  <div class="card-meta">
+                    <span class="muted">5 nights</span>
+                    <span class="price">$1,199</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="btn btn-sm" href="#">Details</a>
+                    <a class="btn btn-outline" href="#">Book</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=900&q=80"
+                    alt="Tokyo"
+                  />
+                  <div class="card-badge">Japan</div>
+                </div>
+                <div class="card-body">
+                  <h3>Tokyo Modern</h3>
+                  <p>
+                    Neon nights, temples and culinary wonders. 5 nights from
+                    $1,299.
+                  </p>
+                  <div class="card-meta">
+                    <span class="muted">5 nights</span>
+                    <span class="price">$1,299</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="btn btn-sm" href="#">Details</a>
+                    <a class="btn btn-outline" href="#">Book</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80"
+                    alt="Rio de Janeiro"
+                  />
+                  <div class="card-badge">Brazil</div>
+                </div>
+                <div class="card-body">
+                  <h3>Rio Rhythms</h3>
+                  <p>
+                    Beaches, samba and vibrant culture. 6 nights from $1,099.
+                  </p>
+                  <div class="card-meta">
+                    <span class="muted">6 nights</span>
+                    <span class="price">$1,099</span>
+                  </div>
+                  <div class="card-actions">
+                    <a class="btn btn-sm" href="#">Details</a>
+                    <a class="btn btn-outline" href="#">Book</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="pagination">
+              <button class="btn btn-outline">Prev</button>
+              <button class="btn btn-outline">1</button>
+              <button class="btn btn-outline">2</button>
+              <button class="btn btn-outline">Next</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-column">
+            <a href="index.html" class="brand">
+              <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M2 12c0 5 4 9 9 9s9-4 9-9S16 3 11 3 2 7 2 12z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span class="brand-name">AzureWings</span>
+            </a>
+            <p class="muted">
+              Your journey begins here. Experience the world with our curated
+              travel packages.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h4>Quick Links</h4>
+            <nav class="footer-nav">
+              <a href="#about">About Us</a>
+              <a href="destinations.html">Destinations</a>
+              <a href="#featured-tours">Tours</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+          </div>
+          <div class="footer-column">
+            <h4>Connect</h4>
+            <div class="socials">
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h4>Newsletter</h4>
+            <p class="muted">
+              Subscribe to our newsletter for the latest travel deals and
+              inspiration.
+            </p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="muted">
+            © <span id="year"></span> AzureWings Travel. All rights reserved.
+          </p>
+          <nav class="footer-nav-bottom">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

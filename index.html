@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AzureWings Travel — Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="AzureWings Travel">
+                <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 12c0 5 4 9 9 9s9-4 9-9S16 3 11 3 2 7 2 12z" fill="currentColor" />
+                </svg>
+                <span class="brand-name">AzureWings</span>
+            </a>
+
+            <nav class="nav" id="mainNav" aria-label="Primary">
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="hamburger"></span>
+                </button>
+
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-cta">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+        <section class="hero image-slider">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy fade-in">
+                    <h1>Your Journey Begins Here</h1>
+                    <p>Experience the world with our curated travel packages. Adventure awaits.</p>
+                    <div class="hero-actions">
+                        <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+                        <a href="contact.html" class="btn btn-ghost">Request a Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Preview -->
+        <section class="section container fade-up" id="popular">
+            <div class="section-head">
+                <h2>Popular Destinations</h2>
+                <p class="muted">Hand-picked for sun, culture, and adventure.</p>
+            </div>
+            <div class="destinations-scroll">
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=80" alt="Kyoto, Japan" />
+                    <div class="destination-card-content">
+                        <h3>Kyoto Dreams</h3>
+                        <a href="destinations.html" class="btn btn-sm">View</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=800&q=80" alt="Tokyo, Japan" />
+                    <div class="destination-card-content">
+                        <h3>Tokyo Neon</h3>
+                        <a href="destinations.html" class="btn btn-sm">View</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?auto=format&fit=crop&w=800&q=80" alt="Paris, France" />
+                    <div class="destination-card-content">
+                        <h3>Parisian Charm</h3>
+                        <a href="destinations.html" class="btn btn-sm">View</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80" alt="Amalfi Coast, Italy" />
+                    <div class="destination-card-content">
+                        <h3>Amalfi Coast</h3>
+                        <a href="destinations.html" class="btn btn-sm">View</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Canadian Rockies" />
+                    <div class="destination-card-content">
+                        <h3>Canadian Rockies</h3>
+                        <a href="destinations.html" class="btn btn-sm">View</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Tours -->
+        <section class="section alt-bg fade-up" id="featured-tours">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Featured Tours</h2>
+                    <p class="muted">Explore our most popular guided tours.</p>
+                </div>
+                <div class="cards-wrap featured-tours-grid">
+                    <article class="card card--featured">
+                        <div class="card-media">
+                            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="Mountain hiking tour" />
+                            <div class="card-badge">Adventure</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Alpine Hiking Expedition</h3>
+                            <p>A 7-day hiking tour through the majestic Alps.</p>
+                            <div class="card-actions">
+                                <a href="#" class="btn btn-sm">Details</a>
+                                <a href="#" class="btn btn-outline">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80" alt="City exploration tour" />
+                            <div class="card-badge">City</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Secrets of Rome</h3>
+                            <p>Discover the hidden gems of the eternal city.</p>
+                            <div class="card-actions">
+                                <a href="#" class="btn btn-sm">Details</a>
+                                <a href="#" class="btn btn-outline">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80" alt="Coastal tour" />
+                            <div class="card-badge">Beach</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Amalfi Coast Discovery</h3>
+                            <p>A scenic tour of the beautiful Amalfi Coast.</p>
+                            <div class="card-actions">
+                                <a href="#" class="btn btn-sm">Details</a>
+                                <a href="#" class="btn btn-outline">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Why choose us -->
+        <section class="section container fade-up" id="about">
+            <div class="about-wrap">
+                <div class="about-media" role="img" aria-label="Traveler exploring">
+                    <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=80" alt="Traveler exploring city" />
+                </div>
+                <div class="about-copy">
+                    <h2>Why travel with AzureWings?</h2>
+                    <ul class="benefits">
+                        <li><strong>Personalized itineraries</strong> — designed for your pace and tastes.</li>
+                        <li><strong>Trusted local partners</strong> — vetted guides and comfortable stays.</li>
+                        <li><strong>Flexible booking</strong> — change dates easily with our support team.</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Talk to an Expert</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section alt-bg fade-up" id="testimonials">
+            <div class="container">
+                <div class="section-head">
+                    <h2>What Our Customers Say</h2>
+                    <p class="muted">Real stories from happy travelers.</p>
+                </div>
+                <div class="testimonial-quote-wrap">
+                    <div class="testimonial-quote">
+                        <blockquote>
+                            <p>"An unforgettable experience! The attention to detail was impeccable. Highly recommended!"</p>
+                            <footer>
+                                <img src="https://i.pravatar.cc/150?img=1" alt="Customer photo">
+                                <span>Sarah L.</span>
+                            </footer>
+                        </blockquote>
+                    </div>
+                    <div class="testimonial-quote">
+                        <blockquote>
+                            <p>"AzureWings made our dream vacation a reality. Everything was perfect, from the planning to the execution."</p>
+                            <footer>
+                                <img src="https://i.pravatar.cc/150?img=2" alt="Customer photo">
+                                <span>John D.</span>
+                            </footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section class="section container fade-up" id="blog">
+            <div class="section-head">
+                <h2>From Our Blog</h2>
+                <p class="muted">Travel tips, stories, and inspiration.</p>
+            </div>
+            <div class="blog-wrap">
+                <article class="blog-post">
+                    <div class="blog-post-media">
+                        <img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?auto=format&fit=crop&w=800&q=80" alt="Blog post image" />
+                    </div>
+                    <div class="blog-post-body">
+                        <h3>10 Tips for Your First Solo Trip</h3>
+                        <p>Traveling alone can be a daunting experience, but with these tips, you'll be ready to conquer the world.</p>
+                        <a href="#" class="btn btn-link">Read more →</a>
+                    </div>
+                </article>
+                <article class="blog-post">
+                    <div class="blog-post-media">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Blog post image" />
+                    </div>
+                    <div class="blog-post-body">
+                        <h3>The Ultimate Packing List for a European Adventure</h3>
+                        <p>Packing for a multi-country trip can be tricky. Here's a comprehensive list to make sure you don't forget anything.</p>
+                        <a href="#" class="btn btn-link">Read more →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-column">
+                    <a href="index.html" class="brand">
+                        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 12c0 5 4 9 9 9s9-4 9-9S16 3 11 3 2 7 2 12z" fill="currentColor" />
+                        </svg>
+                        <span class="brand-name">AzureWings</span>
+                    </a>
+                    <p class="muted">Your journey begins here. Experience the world with our curated travel packages.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <nav class="footer-nav">
+                        <a href="#about">About Us</a>
+                        <a href="destinations.html">Destinations</a>
+                        <a href="#featured-tours">Tours</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <div class="socials">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <p class="muted">Subscribe to our newsletter for the latest travel deals and inspiration.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="muted">© <span id="year"></span> AzureWings Travel. All rights reserved.</p>
+                <nav class="footer-nav-bottom">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
